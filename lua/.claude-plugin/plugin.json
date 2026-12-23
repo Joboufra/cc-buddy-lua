@@ -1,0 +1,6 @@
+{
+  "name": "lua",
+  "version": "1.10.0",
+  "description": "Lúa, una podenca curiosa que persigue gatos, encima del prompt de Claude Code",
+  "author": { "name": "Jose" }
+}

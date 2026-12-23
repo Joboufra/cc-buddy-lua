@@ -1,0 +1,7 @@
+{
+  "name": "cc-buddy-lua",
+  "owner": { "name": "Jose" },
+  "plugins": [
+    { "name": "lua", "source": "./lua", "description": "Lúa, una podenca curiosa que persigue gatos, en tu Claude Code" }
+  ]
+}
